@@ -1,0 +1,561 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.clear-fix {
+  clear: both;
+}
+.container {
+  width: 80%;
+  margin: 50px auto;
+}
+
+.header-text {
+  width: 55%;
+  float: left;
+}
+.image {
+  float: right;
+  width: 40%;
+  text-align: right;
+  margin: 30px;
+}
+.image img {
+  width: 80%;
+  height: 360px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+h1 {
+  margin: 20px;
+  font-size: 60px;
+}
+.header-text p {
+  margin-bottom: 25px;
+  line-height: 1.6;
+  margin: 20px;
+}
+a {
+  display: inline-block;
+  padding: 15px 35px;
+  border-radius: 5px;
+  font-size: 15px;
+  margin-right: 15px;
+  text-decoration: none;
+}
+.btn1 {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  margin-left: 20px;
+}
+.btn2 {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+}
+/* القسم الثاني */
+.boxing {
+  width: 80%;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.FitCore h2 {
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+.FitCore P {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+.card-boxing,
+.card-Expert,
+.card-Flexible {
+  float: left;
+  width: 30%;
+  margin: 3px;
+  padding: 20px;
+  /* padding: 20px; */
+  border: 10px;
+}
+.card-boxing h3,
+.card-Expert h3,
+.card-Flexible h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.card-boxing p {
+  font-size: 17;
+  line-height: 1.6;
+  margin-left: 20px;
+}
+.card-Expert p {
+  font-size: 17;
+  line-height: 1.6;
+}
+.card-Flexible p {
+  font-size: 17;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.style-boxing {
+  background-color: oklch(88.2% 0.059 254.128);
+  border-radius: 10px;
+  padding: 10px;
+}
+.out-box {
+  background-color: blue;
+  width: 60px;
+  padding: 5px;
+  height: 60px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+.in-box {
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  display: block;
+  text-align: center;
+  margin: 10px 10px;
+}
+.style-export {
+  background-color: oklch(95% 0.052 163.051);
+  border-radius: 10px;
+  padding: 10px;
+}
+.outer-box {
+  background-color: rgb(8, 157, 32);
+  width: 60px;
+  padding: 5px;
+  height: 60px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+.inner-box {
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 15px;
+  display: block;
+  text-align: center;
+  margin: 10px 10px;
+}
+.style-Flexible {
+  background-color: oklch(94.6% 0.033 307.174);
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.big-box {
+  background-color: rgb(222, 23, 249);
+  width: 60px;
+  padding: 5px;
+  height: 60px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+.small-box {
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  display: block;
+  text-align: center;
+  margin: 10px 10px;
+}
+/* القسم الثالث */
+.groups {
+  width: 80%;
+  margin: 50px auto;
+}
+
+.groups .image-group {
+  float: left;
+  width: 48%;
+  text-align: right;
+  margin: 20px;
+}
+
+.groups .image-group img {
+  width: 100%;
+  height: 330px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.text-group {
+  float: right;
+}
+.text-group h2 {
+  padding: 15px;
+  font-size: 28px;
+}
+.text-group .line {
+  display: table-cell;
+  width: 20px;
+  vertical-align: middle;
+  padding-right: 10px;
+}
+.text-group ul {
+  float: left;
+  list-style: none;
+  padding: 10px;
+  line-height: 1.6;
+  margin-right: 50px;
+}
+.text-group li {
+  display: table;
+  width: 100%;
+  margin-bottom: 5px;
+}
+.text-group .line .bar {
+  display: inline-block;
+  width: 4px;
+  height: 75px;
+  background-color: black;
+  border-radius: 2px;
+}
+.text-group .content {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 6px;
+}
+/* القسم الرابع */
+.bj-colur {
+  width: 100%;
+  background-color: oklch(98.5% 0.002 247.839);
+  min-height: 100vh;
+  margin-bottom: 15px;
+}
+.bj-colur .comments {
+  width: 80%;
+  margin: 50px auto;
+}
+.collection {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 90px;
+}
+.bj-colur .comments .comment-text {
+  text-align: center;
+  padding: 10px;
+}
+.bj-colur .comments .comment-text p {
+  margin-top: 10px;
+  line-height: 1.6;
+  font-size: 21px;
+  padding: 15px;
+  margin-bottom: 30px;
+}
+.bj-colur .comments .comment-text h2 {
+  font-size: 40px;
+  margin-top: 50px;
+}
+.card-david {
+  float: left;
+  background-color: rgb(134, 171, 247);
+  width: 30%;
+  border-radius: 20px;
+  padding: 25px;
+  margin-right: 40px;
+}
+.img-text {
+  width: 90% auto;
+  padding-top: 10px;
+  float: left;
+  margin: 15px;
+}
+.image-david img {
+  width: 30%;
+  height: 60px;
+  border-radius: 50%;
+}
+.info-david {
+  width: 60%;
+  float: right;
+  padding-left: 10px;
+  margin: 5px;
+}
+.info-david h3 {
+  white-space: nowrap;
+}
+.info-david p {
+  white-space: nowrap;
+  margin-right: 15px;
+}
+.pragraf {
+  line-height: 1.6;
+}
+.collection .card-david:nth-child(1) {
+  background-color: #bedbff;
+  border: 1px solid rgb(139, 171, 247);
+}
+.collection .card-david:nth-child(2) {
+  background-color: rgb(207, 253, 193);
+  border: 2px solid rgb(190, 250, 180);
+}
+.collection .card-david:nth-child(3) {
+  background-color: oklch(90.2% 0.063 306.703);
+  border: 1px solid rgb(225, 200, 250);
+}
+/* القسم الثاني من القسم الرابع */
+.numbers {
+  width: 80% auto;
+  margin: 0 auto;
+  background-color: oklch(96.8% 0.007 247.896);
+  border: 2px solid oklch(90.443% 0.00106 11.851);
+  border-radius: 15px;
+}
+.four-numbers {
+  width: 100%;
+  text-align: center;
+}
+.cell {
+  float: left;
+  width: 25%;
+}
+.cell .number {
+  font-size: 25px;
+  margin-bottom: 5px;
+  margin-top: 30px;
+}
+.cell .Active-Members {
+  margin-bottom: 30px;
+  font-size: 19px;
+}
+/* القسم الخامس  */
+.container-form {
+  padding: 1px;
+  margin-bottom: 50px;
+}
+.container-form h2 {
+  text-align: center;
+  margin-top: 70px;
+  margin-bottom: 15px;
+  overflow: auto;
+  font-size: 30px;
+}
+.container-form p {
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.All-form {
+  width: 65%;
+  margin: 50px auto;
+  background-color: oklch(98.5% 0.002 247.839);
+  padding-bottom: 15px;
+  padding-top: 15px;
+  border-radius: 15px;
+}
+.All {
+  width: 85%;
+  margin: 50px auto;
+}
+.full-name {
+  width: 100%;
+}
+.name {
+  float: left;
+  width: 50%;
+}
+.name input {
+  padding: 20px;
+  width: 100%;
+  border-radius: 10px;
+}
+input::placeholder {
+  font-size: 20px;
+}
+.name label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500px;
+}
+.f-name {
+  padding-right: 10px;
+}
+.l-name {
+  padding-left: 10px;
+}
+.Email {
+  width: 100%;
+}
+.Email input {
+  padding: 20px;
+  width: 100%;
+  border-radius: 10px;
+}
+.Email label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500px;
+  margin-top: 20px;
+}
+.Membership label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500px;
+  margin-top: 20px;
+}
+.Membership select {
+  padding: 20px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 20px;
+}
+.Fitness label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500px;
+  margin-top: 20px;
+}
+.Fitness textarea {
+  padding: 35px;
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+textarea::placeholder {
+  font-size: 20px;
+}
+button {
+  padding: 20px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 20px;
+  background-color: #000;
+  color: #fff;
+}
+.foter-p {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+}
+/* القسم السادس */
+.foter {
+  width: 100%;
+  background-color: oklch(21% 0.034 264.665);
+  padding: 70px 90px;
+}
+.container-fot {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.fit-core {
+  float: left;
+  width: 30%;
+  margin-right: 2%;
+}
+.Quick-Links {
+  float: left;
+  width: 28%;
+  margin: 2%;
+}
+.Contact-Info {
+  float: left;
+  width: 36%;
+  margin-right: 0;
+}
+.Contact-Info {
+  margin-right: 0;
+}
+.fit-core h2 {
+  color: #fff;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.fit-core p {
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: oklch(70.7% 0.022 261.325);
+  width: 107%;
+}
+.fit-core a {
+  display: inline-block;
+  margin-right: 6px;
+  color: oklch(70.7% 0.022 261.325);
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 6px;
+}
+.fit-core a:hover {
+  color: #fff;
+}
+.Quick-Links h3,
+.Contact-Info h3 {
+  font-family: 18px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+.Quick-Links ul,
+.Contact-Info ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.Quick-Links li,
+.Contact-Info li {
+  margin-bottom: 8px;
+}
+.Quick-Links a {
+  text-decoration: none;
+  font-size: 14px;
+  display: block;
+  margin-left: 0;
+  padding-left: 0;
+  color: oklch(70.7% 0.022 261.325);
+}
+.Contact-Info a {
+  text-decoration: none;
+  color: oklch(70.7% 0.022 261.325);
+  font-size: 14px;
+  display: block;
+  margin-bottom: 8px;
+  padding-left: 0;
+  margin-left: 0;
+}
+.Quick-Links a:hover,
+.Contact-Info a:hover {
+  color: #fff;
+}
+.Contact-Info h4 {
+  font-size: 15px;
+  margin: 15px 0 5px;
+  color: #ddd;
+  padding-left: 0;
+}
+.line {
+  width: 100%;
+  margin: 40px 0 20px;
+  color: oklch(70.7% 0.022 261.325);
+  border: 1px solid 20px;
+}
+.bottom {
+  color: oklch(70.7% 0.022 261.325);
+  font-size: 14px;
+}
+.bottom span {
+  float: left;
+}
+.bottom .right-links {
+  float: right;
+}
+.bottom .right-links a {
+  color: oklch(70.7% 0.022 261.325);
+  text-decoration: none;
+  margin-left: 15px;
+}
+.bottom .right-links a:hover {
+  color: #fff;
+}
